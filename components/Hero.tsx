@@ -6,7 +6,7 @@ export function Hero() {
     <div className="section-wrap pt-14 sm:pt-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-5xl border-b border-border pb-20 text-center">
-          <p className="section-label">Rizwan Khan - Data Engineer</p>
+          <p className="section-label">Rizwan Khan - Data Analyst/Engineer</p>
           <h1 className="font-display mx-auto mt-6 max-w-4xl text-balance text-5xl leading-[0.96] tracking-[-0.045em] sm:text-6xl lg:text-7xl">
             I build dashboards and data workflows that make messy data usable.
           </h1>
