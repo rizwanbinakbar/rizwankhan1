@@ -27,7 +27,7 @@ interface Project {
 
 const projects: Project[] = [
   {
-        title: "Comprehensive Financial & Sales Reporting Dashboard",
+        title: "Financial & Sales Reporting Suite",
     summary: "Automated, executive-ready Power BI reporting that combined Dynamics 365, Xero, and Excel to surface profitability and sales insights.",
     tags: ["Power BI", "DAX", "Power Query", "Dynamics 365", "Xero"],
     github: "https://github.com/rizwanbinakbar/Executive-Profitability-Sales-Dashboard",
