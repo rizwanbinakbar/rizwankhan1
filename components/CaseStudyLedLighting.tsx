@@ -156,6 +156,49 @@ export function CaseStudyLedLighting() {
           </ul>
         </section>
 
+        <section className="border-t border-border py-10">
+          <h2 className="section-label">What it looks like</h2>
+          <p className="mt-6 max-w-2xl text-base leading-8 text-muted-foreground">
+            Three views, one model underneath. Shown with sample data, because the client&apos;s real figures
+            stay private. The layout and measures are the ones they use.
+          </p>
+          <figure className="mt-8">
+            <img
+              src="/case-studies/executive-dashboard-sample.svg"
+              alt="Executive reporting view with sample data: gross sales, quote value, gross profit and sales by owner"
+              className="w-full border border-border"
+              loading="lazy"
+            />
+            <figcaption className="mt-3 text-sm leading-6 text-muted-foreground">
+              Executive view. Profit, sales and quotes on one page, refreshed automatically.
+            </figcaption>
+          </figure>
+          <div className="mt-8 grid gap-8 lg:grid-cols-2">
+            <figure>
+              <img
+                src="/case-studies/sales-dashboard-sample.svg"
+                alt="Sales reporting view with sample data: invoices, credits, monthly sales and Xero invoice status"
+                className="w-full border border-border"
+                loading="lazy"
+              />
+              <figcaption className="mt-3 text-sm leading-6 text-muted-foreground">
+                Sales view. Invoices and credits from Xero, next to the sales numbers they affect.
+              </figcaption>
+            </figure>
+            <figure>
+              <img
+                src="/case-studies/quotes-dashboard-sample.svg"
+                alt="Quotes reporting view with sample data: quote count, quote value by owner and quote margin"
+                className="w-full border border-border"
+                loading="lazy"
+              />
+              <figcaption className="mt-3 text-sm leading-6 text-muted-foreground">
+                Quotes view. What has been quoted, by whom, and at what margin.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
         <NumberedList title="What changed" items={results} />
 
         <section className="border-t border-border py-10">
