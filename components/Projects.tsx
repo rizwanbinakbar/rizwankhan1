@@ -17,6 +17,7 @@ interface Project {
   github?: string;
   live?: string;
   liveLabel?: string;
+  caseStudyHref?: string;
   image?: string;
   caseStudy: {
     problem: string[];
@@ -32,6 +33,7 @@ const projects: Project[] = [
     tags: ["Power BI", "DAX", "Power Query", "Dynamics 365", "Xero"],
     github: "https://github.com/rizwanbinakbar/Executive-Profitability-Sales-Dashboard",
     live: "https://rizwanbinakbar.notion.site/Executive-Profitability-Sales-Dashboard-3b940e4cba6880839fd8ed09e093cd73",
+    caseStudyHref: "/case-studies/led-lighting-data-silos",
     caseStudy: {
       problem: [
         "Financial and CRM data lived in separate systems, making net profit unclear.",
@@ -105,6 +107,14 @@ const projects: Project[] = [
 function ProjectLinks({ project }: { project: Project }) {
   return (
     <div className="flex flex-wrap gap-3">
+      {project.caseStudyHref && (
+        <Button variant="outline" size="sm" asChild>
+          <a href={project.caseStudyHref}>
+            <ExternalLink className="mr-2 h-4 w-4" />
+            Read case study
+          </a>
+        </Button>
+      )}
       {project.github && (
         <Button variant="outline" size="sm" asChild>
           <a href={project.github} target="_blank" rel="noreferrer">

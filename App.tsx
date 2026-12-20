@@ -8,6 +8,7 @@ import { Experience } from "./components/Experience";
 import { Education } from "./components/Education";
 import { Contact } from "./components/Contact";
 import { RizwanGPT } from "./components/RizwanGPT";
+import { CaseStudyLedLighting } from "./components/CaseStudyLedLighting";
 
 const navItems = [
   { label: "Projects", href: "#projects" },
@@ -19,10 +20,16 @@ const navItems = [
 
 export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const isRizwanGPTPage = window.location.pathname === "/rizwangpt";
+  const pathname = window.location.pathname.replace(/\/+$/, "") || "/";
+  const isRizwanGPTPage = pathname === "/rizwangpt";
+  const isLedLightingCaseStudy = pathname === "/case-studies/led-lighting-data-silos";
 
   if (isRizwanGPTPage) {
     return <RizwanGPT />;
+  }
+
+  if (isLedLightingCaseStudy) {
+    return <CaseStudyLedLighting />;
   }
 
   return (

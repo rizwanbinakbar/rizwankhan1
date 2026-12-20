@@ -1,7 +1,9 @@
 {
   "rewrites": [
     { "source": "/rizwangpt", "destination": "/" },
-    { "source": "/rizwangpt/", "destination": "/" }
+    { "source": "/rizwangpt/", "destination": "/" },
+    { "source": "/case-studies/led-lighting-data-silos", "destination": "/" },
+    { "source": "/case-studies/led-lighting-data-silos/", "destination": "/" }
   ],
   "headers": [
     {
