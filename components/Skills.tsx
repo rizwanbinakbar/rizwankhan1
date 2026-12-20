@@ -3,7 +3,7 @@ import { Badge } from "./ui/badge";
 const capabilityGroups = [
   {
     title: "Analytics & BI",
-    description: "Build Power BI dashboards, clean datasets, model KPIs, and make reports readable.",
+    description: "Automated Power BI reporting: one trusted model for profit, sales and operational KPIs.",
     tools: ["Power BI", "DAX", "Power Query", "Excel"],
   },
   {
@@ -30,7 +30,7 @@ export function Skills() {
         <div className="section-heading">
           <p className="section-label">Skills</p>
           <h2>What I use.</h2>
-          <p>A short view of the tools and work I am building around.</p>
+          <p>The tools behind the reporting systems I build for clients.</p>
         </div>
 
         <div className="rounded-xl border border-border bg-card">

@@ -14,14 +14,14 @@ const experiences = [
     tools: ["SQL", "Power BI", "Python", "AWS", "PySpark"],
   },
   {
-    role: "Independent Data Projects",
-    organization: "Client and portfolio work",
+    role: "Independent Reporting Consultant",
+    organization: "Client work — UK & US companies",
     period: "2024 - Present",
     location: "Remote",
     bullets: [
-      "Build dashboards from spreadsheets, SQL data, and client notes.",
-      "Prepare reusable measures and reporting views.",
-      "Document assumptions in plain language.",
+      "Connect scattered finance, CRM and spreadsheet data into one reporting model.",
+      "Automate recurring reporting so it refreshes and delivers itself.",
+      "Define profit and sales measures once, so every team reads the same numbers.",
     ],
     tools: ["Power BI", "SQL", "Python", "Power Query"],
   },
@@ -34,7 +34,7 @@ export function Experience() {
         <div className="section-heading">
           <p className="section-label">Experience</p>
           <h2>Experience.</h2>
-          <p>Early data work across reporting, dashboards, and client-facing projects.</p>
+          <p>Client reporting work: connecting scattered systems into one clear, automated view of the business.</p>
         </div>
 
         <div className="grid gap-4">

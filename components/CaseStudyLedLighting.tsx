@@ -14,32 +14,32 @@ import { Button } from "./ui/button";
  */
 
 const email = "rizwanfordata@gmail.com";
-const pilotSubject = encodeURIComponent("Power BI pilot — one automated report in 7 days");
+const pilotSubject = encodeURIComponent("Reporting pilot — one automated report in 7 days");
 
 const snapshot: Array<[string, string]> = [
   ["Client", "UK LED lighting company (name withheld)"],
   ["Industry", "LED lighting"],
-  ["My role", "Power BI developer"],
+  ["My role", "Independent reporting consultant"],
   ["Systems connected", "Dynamics 365, Xero, and Excel"],
-  ["Deliverable", "One Power BI reporting model and executive/team dashboards"],
+  ["Deliverable", "Automated profitability and sales reporting from one trusted model"],
 ];
 
 const problems = [
-  "Financial and CRM data lived in separate systems, so net profit was unclear.",
-  "Out-of-the-box CRM views could not efficiently deliver the raw data volume needed for robust reporting.",
-  "Executives lacked a consistent, timely snapshot of profitability and sales to guide decisions.",
+  "Finance and sales data lived in separate systems, so nobody could see true net profit in one place.",
+  "The CRM's built-in views could not deliver the data volume needed for reporting the business could rely on.",
+  "Executives had no consistent, timely view of profitability and sales, so decisions waited on numbers being pulled together by hand.",
 ];
 
 const built = [
-  "Integrated Dynamics 365, Xero, and SharePoint Excel using Power Query, with custom API pagination where needed.",
-  "Modelled the combined data and wrote DAX measures for true net profit, credit adjustments, and year-on-year KPIs.",
-  "Deployed the dashboards to Power BI Service with row-level security, scheduled refreshes, and executive subscriptions.",
+  "Connected Dynamics 365, Xero, and SharePoint Excel into one reporting model, so the systems stop disagreeing with each other.",
+  "Defined the measures that matter — true net profit including credit adjustments, and year-on-year KPIs — once, in the model, instead of in someone's spreadsheet.",
+  "Automated the refresh and delivery: scheduled updates, row-level security, and executive subscriptions, so the report arrives without anyone rebuilding it.",
 ];
 
 const results = [
-  "Executives and teams work from one dashboard instead of combining separate systems by hand.",
-  "Daily executive snapshots make profitability and sales trends immediately visible.",
-  "Xero credit data is included in the model, so net profit figures reflect real business outcomes.",
+  "One trusted view of profit and sales, instead of combining separate systems by hand.",
+  "A daily snapshot for executives — reporting that updates itself rather than waiting for someone to assemble it.",
+  "Net profit that includes Xero credit data, so the number reflects what the business actually made.",
 ];
 
 const tools = ["Power BI", "Power Query", "DAX", "Dynamics 365", "Xero", "Excel / SharePoint"];
@@ -65,7 +65,7 @@ function NumberedList({ title, items }: { title: string; items: string[] }) {
 export function CaseStudyLedLighting() {
   useEffect(() => {
     const previousTitle = document.title;
-    document.title = "UK LED Lighting Case Study — Dynamics 365, Xero and Excel in Power BI | Rizwan Khan";
+    document.title = "UK LED Lighting Case Study — Automated Profit & Sales Reporting | Rizwan Khan";
     return () => {
       document.title = previousTitle;
     };
@@ -95,12 +95,12 @@ export function CaseStudyLedLighting() {
         <section className="border-b border-border py-14 sm:py-20">
           <p className="section-label">Case study — UK LED lighting company</p>
           <h1 className="font-display mt-6 max-w-4xl text-balance text-5xl leading-[0.98] tracking-[-0.045em] sm:text-6xl">
-            Dynamics 365, Xero and Excel, brought into one Power BI reporting model.
+            They could not see true profit in one place. Now reporting runs itself.
           </h1>
           <p className="mt-8 max-w-2xl text-pretty text-lg leading-8 text-muted-foreground">
-            I connected a UK LED lighting company&apos;s scattered systems so executives and teams could use one
-            dashboard for profitability and sales reporting, instead of pulling the picture together from separate
-            places.
+            A UK LED lighting company&apos;s finance and sales data sat in Dynamics 365, Xero and Excel. I
+            connected them into one automated reporting system, so executives get a clear daily view of
+            profitability and sales — without anyone stitching spreadsheets together by hand.
           </p>
           <p className="mt-6 max-w-2xl text-sm leading-7 text-muted-foreground">
             I&apos;ve delivered 15 projects overall. This is one of two where I brought multiple systems into a
@@ -134,14 +134,14 @@ export function CaseStudyLedLighting() {
             </div>
             <div className="border border-border bg-card px-4 py-6">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-muted-foreground">One data model</p>
-              <p className="mt-3 font-semibold leading-7">Power Query + DAX measures</p>
+              <p className="mt-3 font-semibold leading-7">One trusted reporting model</p>
             </div>
             <div className="flex items-center justify-center text-accent-orange" aria-hidden="true">
               <ArrowRight className="h-5 w-5 rotate-90 sm:rotate-0" />
             </div>
             <div className="border border-border bg-card px-4 py-6">
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-muted-foreground">Dashboards</p>
-              <p className="mt-3 font-semibold leading-7">Executives and teams, refreshed on schedule</p>
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-muted-foreground">Automated reporting</p>
+              <p className="mt-3 font-semibold leading-7">Daily profit &amp; sales view for executives and teams</p>
             </div>
           </div>
           <ul className="mt-8 grid gap-5">
@@ -173,14 +173,35 @@ export function CaseStudyLedLighting() {
           </p>
         </section>
 
+        <section className="border-t border-border py-10">
+          <h2 className="section-label">Who this is for</h2>
+          <div className="mt-6 grid gap-8 lg:grid-cols-2">
+            <p className="max-w-xl text-base leading-8 text-foreground">
+              Companies that have outgrown spreadsheets but are not big enough to hire a full-time data
+              engineer. The data is there — in the finance system, the CRM, and a dozen Excel files — but
+              nobody has one clear, current picture of what is happening in the business.
+            </p>
+            <ul className="grid gap-3 text-base leading-8 text-muted-foreground">
+              <li>Month-end reporting means exporting and stitching files together by hand.</li>
+              <li>Finance and sales numbers do not match, and nobody is sure which is right.</li>
+              <li>One person holds the reporting spreadsheet together — and it breaks when they are away.</li>
+            </ul>
+          </div>
+          <p className="mt-6 max-w-2xl text-base leading-8 text-muted-foreground">
+            That is the problem I solve: clarity, automated reporting, and the hours back that manual
+            reporting was eating.
+          </p>
+        </section>
+
         <section className="mb-16 border border-border bg-card px-5 py-10 sm:px-8">
           <p className="section-label">Start with one report</p>
           <h2 className="font-display mt-4 max-w-3xl text-balance text-3xl leading-tight tracking-[-0.03em] sm:text-4xl">
-            Still combining Xero and spreadsheets by hand for monthly reporting?
+            Still stitching spreadsheets together to see how the business is doing?
           </h2>
           <p className="mt-5 max-w-2xl text-base leading-8 text-muted-foreground">
-            I offer a fixed-price pilot: one automated report or dashboard built from your real data in 7 days,
-            with read-only access. If it works, we scope the full build from there.
+            Start small: a fixed-price pilot — one automated report built from your real data in 7 days, with
+            read-only access and no disruption to your systems. You see your own numbers clearly first; then we
+            decide together whether the full build is worth it.
           </p>
           <Button size="lg" asChild className="mt-8 w-full sm:w-auto">
             <a href={`mailto:${email}?subject=${pilotSubject}`}>
@@ -194,7 +215,7 @@ export function CaseStudyLedLighting() {
       <footer className="border-t border-border px-4 py-8">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p className="font-semibold text-foreground">Rizwan Khan</p>
-          <p>Power BI reporting that connects scattered systems into one model.</p>
+          <p>I help growing companies see what is happening in their business — automated reporting, without a full-time data hire.</p>
         </div>
       </footer>
     </div>

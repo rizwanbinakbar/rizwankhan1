@@ -8,7 +8,7 @@ const contactLinks = [
   {
     label: "Email",
     value: email,
-    href: `mailto:${email}?subject=${encodeURIComponent("Portfolio inquiry")}`,
+    href: `mailto:${email}?subject=${encodeURIComponent("Reporting inquiry")}`,
     icon: Mail,
   },
   {
@@ -54,11 +54,11 @@ export function Contact() {
               <p className="section-label">Contact</p>
               <h2 className="font-display mt-3 text-3xl tracking-tight sm:text-4xl">Let&apos;s talk.</h2>
               <p className="mt-4 max-w-2xl text-base leading-8 text-muted-foreground">
-                Available for data roles, reporting work, and serious client projects. Email or LinkedIn works best.
+                If reporting still means stitching spreadsheets together by hand, tell me which systems your data lives in — I will tell you honestly whether I can help.
               </p>
               <div className="mt-5 flex items-center gap-2 text-sm text-muted-foreground">
                 <MapPin className="h-4 w-4 text-accent-orange" />
-                <span>Pakistan - available for remote work</span>
+                <span>Working remotely with UK &amp; US companies</span>
               </div>
             </div>
 
@@ -77,7 +77,7 @@ export function Contact() {
                 );
               })}
               <Button asChild className="mt-2">
-                <a href={`mailto:${email}?subject=${encodeURIComponent("Portfolio inquiry")}`}>
+                <a href={`mailto:${email}?subject=${encodeURIComponent("Reporting inquiry")}`}>
                   <Mail className="mr-2 h-4 w-4" />
                   Open email draft
                 </a>

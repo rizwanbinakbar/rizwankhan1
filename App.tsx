@@ -110,7 +110,7 @@ export default function App() {
       <footer className="border-t border-border px-4 py-8">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p className="font-semibold text-foreground">Rizwan Khan</p>
-          <p>Dashboards, SQL, and reporting workflows.</p>
+          <p>Automated reporting that connects scattered systems into one clear view.</p>
         </div>
       </footer>
     </div>

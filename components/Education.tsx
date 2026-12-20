@@ -6,7 +6,7 @@ import { Award, ExternalLink } from "lucide-react";
 const university = {
   name: "Emerson University Multan",
   degree: "BS Artificial Intelligence",
-  cgpa: "3.8/4.0",
+  cgpa: "3.54/4.0",
   period: "2024 - 2028",
   coursework: ["Data Structures", "Statistics", "Computer Organization", "Software Engineering"],
 };
