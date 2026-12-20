@@ -20,7 +20,7 @@ const snapshot: Array<[string, string]> = [
   ["Client", "UK LED lighting company (name withheld)"],
   ["Industry", "LED lighting"],
   ["My role", "Independent reporting consultant"],
-  ["Systems connected", "Dynamics 365, Xero, and Excel"],
+  ["Systems connected", "Dynamics 365, Xero, SharePoint, and Excel"],
   ["Deliverable", "One automated report covering profit, sales and quotes"],
 ];
 
@@ -33,12 +33,13 @@ const problems = [
 const built = [
   "I connected Dynamics 365, Xero, SharePoint and Excel into one model. Four sources, one set of numbers.",
   "I worked out the measures that matter, including true net profit after credits, so the report matches how the business actually runs.",
-  "Then I automated it. The report refreshes on schedule and lands in directors' inboxes. Nobody rebuilds it by hand any more.",
+  "Then I automated it. The report refreshes on schedule, access is controlled by role, and the executive view lands in directors' inboxes. Nobody rebuilds it by hand any more.",
 ];
 
 const results = [
   "Directors open one report in the morning and see profit, sales and quotes together.",
-  "The numbers agree with each other, because they come from one model instead of four separate exports.",
+  "Finance gets net profit after credits from the same model as sales, instead of arguing about which export is right.",
+  "Sales can see quoted value and margin by owner without waiting for somebody to rebuild a spreadsheet.",
   "Month end no longer starts with somebody rebuilding the same spreadsheet before anyone can see how the business did.",
 ];
 
@@ -106,6 +107,22 @@ export function CaseStudyLedLighting() {
             I have delivered 15 projects so far. This is one of two where I joined several systems into a single
             reporting model.
           </p>
+          <figure className="mt-12">
+            <img
+              src="/case-studies/executive-dashboard-sample.svg"
+              alt="Executive reporting view with sample data: gross sales, quote value, gross profit and sales by owner"
+              className="w-full border border-border"
+            />
+            <figcaption className="mt-3 flex flex-col gap-2 text-sm leading-6 text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
+              <span>
+                Executive view, shown with sample data. The client&apos;s figures stay private. The layout and
+                measures are the ones they use.
+              </span>
+              <a href="#pilot" className="focus-ring shrink-0 font-semibold text-foreground hover:text-accent-orange">
+                See the 7-day pilot
+              </a>
+            </figcaption>
+          </figure>
         </section>
 
         <section className="grid gap-10 border-b border-border py-10 lg:grid-cols-[16rem_minmax(0,1fr)]">
@@ -127,7 +144,7 @@ export function CaseStudyLedLighting() {
           <div className="mt-6 grid items-stretch gap-3 text-center sm:grid-cols-[1fr_auto_1fr_auto_1fr]">
             <div className="border border-border bg-card px-4 py-6">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-muted-foreground">Sources</p>
-              <p className="mt-3 font-semibold leading-7">Dynamics 365 · Xero · Excel</p>
+              <p className="mt-3 font-semibold leading-7">Dynamics 365 · Xero · SharePoint · Excel</p>
             </div>
             <div className="flex items-center justify-center text-accent-orange" aria-hidden="true">
               <ArrowRight className="h-5 w-5 rotate-90 sm:rotate-0" />
@@ -157,22 +174,11 @@ export function CaseStudyLedLighting() {
         </section>
 
         <section className="border-t border-border py-10">
-          <h2 className="section-label">What it looks like</h2>
+          <h2 className="section-label">Sales and quotes views</h2>
           <p className="mt-6 max-w-2xl text-base leading-8 text-muted-foreground">
-            Three views, one model underneath. Shown with sample data, because the client&apos;s real figures
-            stay private. The layout and measures are the ones they use.
+            The same model also feeds the sales and quotes views. Again, the figures below are sample data. The
+            client&apos;s real numbers stay private.
           </p>
-          <figure className="mt-8">
-            <img
-              src="/case-studies/executive-dashboard-sample.svg"
-              alt="Executive reporting view with sample data: gross sales, quote value, gross profit and sales by owner"
-              className="w-full border border-border"
-              loading="lazy"
-            />
-            <figcaption className="mt-3 text-sm leading-6 text-muted-foreground">
-              Executive view. Profit, sales and quotes on one page, refreshed automatically.
-            </figcaption>
-          </figure>
           <div className="mt-8 grid gap-8 lg:grid-cols-2">
             <figure>
               <img
@@ -236,20 +242,38 @@ export function CaseStudyLedLighting() {
           </p>
         </section>
 
-        <section className="mb-16 border border-border bg-card px-5 py-10 sm:px-8">
+        <section id="pilot" className="mb-16 scroll-mt-24 border border-border bg-card px-5 py-10 sm:px-8">
           <p className="section-label">Start with one report</p>
           <h2 className="font-display mt-4 max-w-3xl text-balance text-3xl leading-tight tracking-[-0.03em] sm:text-4xl">
             Sound familiar?
           </h2>
           <p className="mt-5 max-w-2xl text-base leading-8 text-muted-foreground">
-            Start with one report. Fixed price, built from your real data in 7 days, read-only access, and no
-            changes to your systems. You see your own numbers clearly first, then decide whether the full build
-            is worth it.
+            Start with one report. Fixed price, built from your real data in 7 days from access, read-only, and
+            no changes to your systems. We agree the definitions first, so profit means the same thing to finance
+            and sales. An NDA is available if you need one.
+          </p>
+          <div className="mt-8 grid gap-6 border-t border-border pt-8 sm:grid-cols-3">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-muted-foreground">You provide</p>
+              <p className="mt-2 text-base leading-7">Read-only access to the systems behind one report.</p>
+            </div>
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-muted-foreground">We agree</p>
+              <p className="mt-2 text-base leading-7">What profit, sales and quotes mean in your business.</p>
+            </div>
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-muted-foreground">You get</p>
+              <p className="mt-2 text-base leading-7">One automated report using your own numbers.</p>
+            </div>
+          </div>
+          <p className="mt-8 max-w-2xl text-sm leading-7 text-muted-foreground">
+            You work directly with me. I am based in Pakistan and work remotely with UK companies. Tell me the two
+            systems your reporting depends on, and I will tell you plainly whether a pilot fits.
           </p>
           <Button size="lg" asChild className="mt-8 w-full sm:w-auto">
             <a href={`mailto:${email}?subject=${pilotSubject}`}>
               <Mail className="mr-2 h-4 w-4" />
-              Email me about a pilot
+              Email me your systems
             </a>
           </Button>
         </section>
