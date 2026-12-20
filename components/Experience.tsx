@@ -15,7 +15,7 @@ const experiences = [
   },
   {
     role: "Independent Reporting Consultant",
-    organization: "Client work — UK & US companies",
+    organization: "Client work, UK and US companies",
     period: "2024 - Present",
     location: "Remote",
     bullets: [

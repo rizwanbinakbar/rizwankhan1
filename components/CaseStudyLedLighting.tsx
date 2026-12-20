@@ -14,32 +14,32 @@ import { Button } from "./ui/button";
  */
 
 const email = "rizwanfordata@gmail.com";
-const pilotSubject = encodeURIComponent("Reporting pilot — one automated report in 7 days");
+const pilotSubject = encodeURIComponent("Reporting pilot: one automated report in 7 days");
 
 const snapshot: Array<[string, string]> = [
   ["Client", "UK LED lighting company (name withheld)"],
   ["Industry", "LED lighting"],
   ["My role", "Independent reporting consultant"],
   ["Systems connected", "Dynamics 365, Xero, and Excel"],
-  ["Deliverable", "Automated profitability and sales reporting from one trusted model"],
+  ["Deliverable", "One automated report covering profit, sales and quotes"],
 ];
 
 const problems = [
-  "Finance and sales data lived in separate systems, so nobody could see true net profit in one place.",
-  "The CRM's built-in views could not deliver the data volume needed for reporting the business could rely on.",
-  "Executives had no consistent, timely view of profitability and sales, so decisions waited on numbers being pulled together by hand.",
+  "Sales sat in Dynamics 365. Money sat in Xero. Everything else sat in SharePoint lists and Excel files.",
+  "To answer a simple question, someone had to export from each system and stitch the pieces together by hand.",
+  "Net profit was the worst of it. Credits recorded in Xero never made it into the sales numbers, so nobody fully trusted the figure in front of them.",
 ];
 
 const built = [
-  "Connected Dynamics 365, Xero, and SharePoint Excel into one reporting model, so the systems stop disagreeing with each other.",
-  "Defined the measures that matter — true net profit including credit adjustments, and year-on-year KPIs — once, in the model, instead of in someone's spreadsheet.",
-  "Automated the refresh and delivery: scheduled updates, row-level security, and executive subscriptions, so the report arrives without anyone rebuilding it.",
+  "I connected Dynamics 365, Xero, SharePoint and Excel into one model. Four sources, one set of numbers.",
+  "I worked out the measures that matter, including true net profit after credits, so the report matches how the business actually runs.",
+  "Then I automated it. The report refreshes on schedule and lands in directors' inboxes. Nobody rebuilds it by hand any more.",
 ];
 
 const results = [
-  "One trusted view of profit and sales, instead of combining separate systems by hand.",
-  "A daily snapshot for executives — reporting that updates itself rather than waiting for someone to assemble it.",
-  "Net profit that includes Xero credit data, so the number reflects what the business actually made.",
+  "Directors open one report in the morning and see profit, sales and quotes together.",
+  "The numbers agree with each other, because they come from one model instead of four separate exports.",
+  "Month end no longer starts with somebody rebuilding the same spreadsheet before anyone can see how the business did.",
 ];
 
 const tools = ["Power BI", "Power Query", "DAX", "Dynamics 365", "Xero", "Excel / SharePoint"];
@@ -65,7 +65,7 @@ function NumberedList({ title, items }: { title: string; items: string[] }) {
 export function CaseStudyLedLighting() {
   useEffect(() => {
     const previousTitle = document.title;
-    document.title = "UK LED Lighting Case Study — Automated Profit & Sales Reporting | Rizwan Khan";
+    document.title = "UK LED Lighting Case Study: Automated Profit and Sales Reporting | Rizwan Khan";
     return () => {
       document.title = previousTitle;
     };
@@ -93,18 +93,18 @@ export function CaseStudyLedLighting() {
 
       <main className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <section className="border-b border-border py-14 sm:py-20">
-          <p className="section-label">Case study — UK LED lighting company</p>
+          <p className="section-label">Case study: UK LED lighting company</p>
           <h1 className="font-display mt-6 max-w-4xl text-balance text-5xl leading-[0.98] tracking-[-0.045em] sm:text-6xl">
-            They could not see true profit in one place. Now reporting runs itself.
+            Their data was in four places. Now they open one report.
           </h1>
           <p className="mt-8 max-w-2xl text-pretty text-lg leading-8 text-muted-foreground">
-            A UK LED lighting company&apos;s finance and sales data sat in Dynamics 365, Xero and Excel. I
-            connected them into one automated reporting system, so executives get a clear daily view of
-            profitability and sales — without anyone stitching spreadsheets together by hand.
+            A UK LED lighting company asked me to fix their reporting. Sales, finance and spreadsheet data did
+            not talk to each other, so getting a clear picture of profit and sales meant manual work every single
+            time. I connected the lot into one automated reporting system.
           </p>
           <p className="mt-6 max-w-2xl text-sm leading-7 text-muted-foreground">
-            I&apos;ve delivered 15 projects overall. This is one of two where I brought multiple systems into a
-            single reporting model.
+            I have delivered 15 projects so far. This is one of two where I joined several systems into a single
+            reporting model.
           </p>
         </section>
 
@@ -120,7 +120,7 @@ export function CaseStudyLedLighting() {
           </dl>
         </section>
 
-        <NumberedList title="The problem before" items={problems} />
+        <NumberedList title="Where they started" items={problems} />
 
         <section className="border-t border-border py-10" aria-label="How the systems connect">
           <h2 className="section-label">What I built</h2>
@@ -168,8 +168,8 @@ export function CaseStudyLedLighting() {
             ))}
           </div>
           <p className="mt-6 max-w-2xl text-sm leading-7 text-muted-foreground">
-            Client name withheld. I can walk through the model structure and measures on a call without sharing
-            client data.
+            I have left the company name out. On a call I can walk you through how the model works without
+            showing you their data.
           </p>
         </section>
 
@@ -178,30 +178,30 @@ export function CaseStudyLedLighting() {
           <div className="mt-6 grid gap-8 lg:grid-cols-2">
             <p className="max-w-xl text-base leading-8 text-foreground">
               Companies that have outgrown spreadsheets but are not big enough to hire a full-time data
-              engineer. The data is there — in the finance system, the CRM, and a dozen Excel files — but
-              nobody has one clear, current picture of what is happening in the business.
+              engineer. The data is all there, in the finance system, the CRM and a dozen Excel files. What is
+              missing is one clear, current picture of what is happening in the business.
             </p>
             <ul className="grid gap-3 text-base leading-8 text-muted-foreground">
               <li>Month-end reporting means exporting and stitching files together by hand.</li>
               <li>Finance and sales numbers do not match, and nobody is sure which is right.</li>
-              <li>One person holds the reporting spreadsheet together — and it breaks when they are away.</li>
+              <li>One person holds the reporting spreadsheet together, and it falls apart when they are on holiday.</li>
             </ul>
           </div>
           <p className="mt-6 max-w-2xl text-base leading-8 text-muted-foreground">
-            That is the problem I solve: clarity, automated reporting, and the hours back that manual
-            reporting was eating.
+            That is the problem I solve. You get clarity, reporting that runs itself, and the time back that
+            manual reporting was eating.
           </p>
         </section>
 
         <section className="mb-16 border border-border bg-card px-5 py-10 sm:px-8">
           <p className="section-label">Start with one report</p>
           <h2 className="font-display mt-4 max-w-3xl text-balance text-3xl leading-tight tracking-[-0.03em] sm:text-4xl">
-            Still stitching spreadsheets together to see how the business is doing?
+            Sound familiar?
           </h2>
           <p className="mt-5 max-w-2xl text-base leading-8 text-muted-foreground">
-            Start small: a fixed-price pilot — one automated report built from your real data in 7 days, with
-            read-only access and no disruption to your systems. You see your own numbers clearly first; then we
-            decide together whether the full build is worth it.
+            Start with one report. Fixed price, built from your real data in 7 days, read-only access, and no
+            changes to your systems. You see your own numbers clearly first, then decide whether the full build
+            is worth it.
           </p>
           <Button size="lg" asChild className="mt-8 w-full sm:w-auto">
             <a href={`mailto:${email}?subject=${pilotSubject}`}>
@@ -215,7 +215,7 @@ export function CaseStudyLedLighting() {
       <footer className="border-t border-border px-4 py-8">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p className="font-semibold text-foreground">Rizwan Khan</p>
-          <p>I help growing companies see what is happening in their business — automated reporting, without a full-time data hire.</p>
+          <p>I help growing companies see what is happening in their business, without hiring a full-time data engineer.</p>
         </div>
       </footer>
     </div>
