@@ -5,10 +5,11 @@ import { Button } from "./ui/button";
 
 /*
  * Case-study evidence rules (do not remove without updating the copy):
- * - The client is anonymised. Do not name them without written permission.
- * - Do not add an hours-saved figure, a quote, a headcount, or a build
- *   timeline until Rizwan supplies a measured/client-confirmed number,
- *   how it was measured, and permission to publish a quote.
+ * - The client is anonymised. Rizwan does not want them named publicly.
+ * - The client has confirmed the system saves their team an estimated
+ *   6 to 8 hours a week previously spent producing weekly reports.
+ * - Do not add a quote, a headcount, or a build timeline until Rizwan
+ *   supplies the detail and permission to publish it.
  * - Proof stays narrow: 15 projects delivered overall, 2 of them true
  *   multi-system ("data silos") builds, this being one of those two.
  */
@@ -22,6 +23,7 @@ const snapshot: Array<[string, string]> = [
   ["My role", "Independent reporting consultant"],
   ["Systems connected", "Dynamics 365, Xero, SharePoint, and Excel"],
   ["Deliverable", "One automated report covering profit, sales and quotes"],
+  ["Result", "6 to 8 hours saved every week, confirmed by the client"],
 ];
 
 const problems = [
@@ -37,6 +39,7 @@ const built = [
 ];
 
 const results = [
+  "The client confirms the system saves their team 6 to 8 hours every week that they used to spend producing weekly reports by hand.",
   "Directors open one report in the morning and see profit, sales and quotes together.",
   "Finance gets net profit after credits from the same model as sales, instead of arguing about which export is right.",
   "Sales can see quoted value and margin by owner without waiting for somebody to rebuild a spreadsheet.",
@@ -105,7 +108,7 @@ export function CaseStudyLedLighting() {
           </p>
           <p className="mt-6 max-w-2xl text-sm leading-7 text-muted-foreground">
             I have delivered 15 projects so far. This is one of two where I joined several systems into a single
-            reporting model.
+            reporting model. The client confirms it saves their team 6 to 8 hours every week.
           </p>
           <figure className="mt-12">
             <img
