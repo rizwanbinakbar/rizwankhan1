@@ -33,7 +33,7 @@ const projects: Project[] = [
     tags: ["Power BI", "DAX", "Power Query", "Dynamics 365", "Xero"],
     github: "https://github.com/rizwanbinakbar/Executive-Profitability-Sales-Dashboard",
     live: "https://rizwanbinakbar.notion.site/Executive-Profitability-Sales-Dashboard-3b940e4cba6880839fd8ed09e093cd73",
-    caseStudyHref: "/case-studies/led-lighting-data-silos",
+    caseStudyHref: "/led-case-study",
     caseStudy: {
       problem: [
         "Financial and CRM data lived in separate systems, making net profit unclear.",

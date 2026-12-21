@@ -122,7 +122,7 @@ export function CaseStudyLedLighting() {
                 measures are the ones they use.
               </span>
               <a href="#pilot" className="focus-ring shrink-0 font-semibold text-foreground hover:text-accent-orange">
-                See the 7-day pilot
+                See the £950 pilot
               </a>
             </figcaption>
           </figure>
@@ -246,14 +246,15 @@ export function CaseStudyLedLighting() {
         </section>
 
         <section id="pilot" className="mb-16 scroll-mt-24 border border-border bg-card px-5 py-10 sm:px-8">
-          <p className="section-label">Start with one report</p>
+          <p className="section-label">7-day pilot: £950 fixed</p>
           <h2 className="font-display mt-4 max-w-3xl text-balance text-3xl leading-tight tracking-[-0.03em] sm:text-4xl">
             Sound familiar?
           </h2>
           <p className="mt-5 max-w-2xl text-base leading-8 text-muted-foreground">
-            Start with one report. Fixed price, built from your real data in 7 days from access, read-only, and
-            no changes to your systems. We agree the definitions first, so profit means the same thing to finance
-            and sales. An NDA is available if you need one.
+            Start with one report for £950 fixed. It is built from your real data in 7 days from access,
+            read-only, with no changes to your systems. We agree the definitions first, so profit means the same
+            thing to finance and sales. An NDA is available if you need one. Payment is 50% upfront and 50% on
+            delivery. Additional reports or sources are quoted separately.
           </p>
           <div className="mt-8 grid gap-6 border-t border-border pt-8 sm:grid-cols-3">
             <div>

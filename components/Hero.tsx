@@ -18,7 +18,7 @@ export function Hero() {
 
           <div className="mx-auto mt-8 flex max-w-3xl min-w-0 flex-col justify-center gap-3 sm:flex-row sm:flex-wrap">
             <Button size="lg" asChild className="w-full sm:w-auto">
-              <a href="/case-studies/led-lighting-data-silos">
+              <a href="/led-case-study">
                 See a client case study
                 <ArrowRight className="ml-2 h-4 w-4" />
               </a>

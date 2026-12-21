@@ -1,7 +1,21 @@
 {
+  "redirects": [
+    {
+      "source": "/case-studies/led-lighting-data-silos",
+      "destination": "/led-case-study",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/led-lighting-data-silos/",
+      "destination": "/led-case-study",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     { "source": "/rizwangpt", "destination": "/" },
     { "source": "/rizwangpt/", "destination": "/" },
+    { "source": "/led-case-study", "destination": "/" },
+    { "source": "/led-case-study/", "destination": "/" },
     { "source": "/case-studies/led-lighting-data-silos", "destination": "/" },
     { "source": "/case-studies/led-lighting-data-silos/", "destination": "/" }
   ],

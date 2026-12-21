@@ -22,7 +22,8 @@ export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const pathname = window.location.pathname.replace(/\/+$/, "") || "/";
   const isRizwanGPTPage = pathname === "/rizwangpt";
-  const isLedLightingCaseStudy = pathname === "/case-studies/led-lighting-data-silos";
+  const isLedLightingCaseStudy =
+    pathname === "/led-case-study" || pathname === "/case-studies/led-lighting-data-silos";
 
   if (isRizwanGPTPage) {
     return <RizwanGPT />;
